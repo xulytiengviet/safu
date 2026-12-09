@@ -1,5 +1,5 @@
 {
-  "checkedAtUTC": "2026-12-08T11:50:41.957118+00:00",
+  "checkedAtUTC": "2026-12-09T12:44:07.756456+00:00",
   "checks": {
     "upstream_snapshot": {
       "ok": true,
@@ -22,8 +22,8 @@
     "binance_statement": {
       "ok": true,
       "httpStatus": 200,
-      "sha256": "2447ca137747a88adfbee02fe1af56bd8a83dfaec2d3117f60ffa9a76e057e59",
-      "bytes": 147651,
+      "sha256": "7820641fff105ddc820d16e49091ace06022329daf0c4f98daba34f9ecfc2301",
+      "bytes": 152298,
       "lastModified": null,
       "etag": null,
       "note": "Retrieval success does not imply that figures or claims were independently verified"
